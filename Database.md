@@ -1,7 +1,7 @@
 # Welcome to the database wiki.
 
 ## ER-diagram
-![ER-Diagram](https://raw.githubusercontent.com/kenn7575/sop-it-service-solution/main/ER-Diagram.pdf)
+![ER-Diagram](https://raw.githubusercontent.com/kenn7575/sop-it-service-solution/main/ER-Diagram.png)
 
 ## tables
 - addresses
